@@ -1,1 +1,1 @@
-tarea clase TODO 2
+tarea clase 2 TODO
